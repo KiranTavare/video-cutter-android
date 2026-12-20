@@ -68,7 +68,8 @@ other apps and can be updated in place.
 
 - `video-cutter-android-source.zip` - the source of v1.0
 - `video-cutter-android-source-v1.1.zip` - the source of v1.1: play and pause on a marked part, a button that clears the marks for this part, and short words when marking with the volume keys
-- `video-cutter-android-source-v1.2.zip` - the source of v1.2: the preview plays the finished video (the kept stretches joined, with the cut parts left out), with play and pause on the same button and a part before and a part after to jump to
-- `video-cutter-android-source-v1.4.zip` - the source of v1.4: nothing is spoken over the video. No announcement on play, pause, moving between parts or the end; each play button keeps one fixed name; only the volume keys say "Start mark added" or "End mark added"
-- `video-cutter-android-source-v1.6.zip` - the source of v1.6: only the play buttons stay silent, every other announcement is back as in v1.2, and the finished video can be shared through the phone's own share sheet
-- `video-cutter-android-source-v1.7.zip` - the source of v1.7: the three choices about what to do with the marked parts come first, at the top of the marking area, and the chosen mode is said when the app opens
+- `video-cutter-android-source-v1.2.zip` - the source of v1.2: the preview plays the finished video, with play and pause on the same button and a part before and a part after to jump to
+- `video-cutter-android-source-v1.4.zip` - the source of v1.4: nothing spoken over the video
+- `video-cutter-android-source-v1.6.zip` - the source of v1.6: only the play buttons stay silent, every other announcement is back, and the finished video can be shared
+- `video-cutter-android-source-v1.7.zip` - the source of v1.7: the three mode choices come first, and the chosen mode is said when the app opens
+- `video-cutter-android-source-v1.9.zip` - the source of v1.9: a fast cut that copies instead of re-encoding, the screen kept awake while it cuts, undo of the last action, and a name plus a chosen folder for the saved video
