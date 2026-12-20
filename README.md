@@ -68,3 +68,4 @@ other apps and can be updated in place.
 
 - `video-cutter-android-source.zip` - the source of v1.0
 - `video-cutter-android-source-v1.1.zip` - the source of v1.1: play and pause on a marked part, a button that clears the marks for this part, and short words when marking with the volume keys
+- `video-cutter-android-source-v1.2.zip` - the source of v1.2: the preview plays the finished video (the kept stretches joined, with the cut parts left out), with play and pause on the same button and a part before and a part after to jump to
