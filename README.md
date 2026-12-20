@@ -63,3 +63,8 @@ other apps and can be updated in place.
 - The clip windows handed to the cutter were checked on 598 stretches: none empty, none
   negative, joined results in order, remove results never overlapping, rounding drift under
   a thousandth of a second
+
+## Versions
+
+- `video-cutter-android-source.zip` - the source of v1.0
+- `video-cutter-android-source-v1.1.zip` - the source of v1.1: play and pause on a marked part, a button that clears the marks for this part, and short words when marking with the volume keys
